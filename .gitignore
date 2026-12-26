@@ -1,0 +1,10 @@
+.DS_Store
+.vs/
+*.suo
+[Bb]in/
+[Oo]bj/
+packages/
+local-dependencies/*
+!local-dependencies/README.md
+Image/
+*.dll

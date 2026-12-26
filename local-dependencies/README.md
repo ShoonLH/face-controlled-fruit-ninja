@@ -1,0 +1,1 @@
+Supply your authorized FaceRecognition.dll at local-dependencies/FaceRecognition.dll. Place authorized Haar cascade XML files under local-dependencies/Haarcascade. These files must be available locally from the original tracker setup. They are deliberately excluded from Git. Do not copy enrolled face images or the original Image folder.
